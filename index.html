@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Made al Poble · Sabors artesans valencians</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="index.html">Made al Poble</a>
+      <nav class="nav">
+        <a href="#quienes">Quiénes somos</a>
+        <a href="#productos">Productos</a>
+        <a href="tienda.html">Tienda</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <h1>Sabors artesans valencians</h1>
+        <p>Connectant petits obradors amb persones que valoren l’origen, la qualitat i la sostenibilitat.</p>
+        <div class="cta-row">
+          <a class="btn" href="tienda.html">Ver tienda</a>
+          <a class="btn ghost" href="#quienes">Conócenos</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="quienes" class="section">
+      <div class="wrap two-col">
+        <div>
+          <h2>Quiénes somos</h2>
+          <p>Made al Poble és una iniciativa per a acostar productes artesans de pobles valencians a qualsevol lloc. Treballem amb petits obradors i famílies que elaboren receptes tradicionals.</p>
+          <ul class="checklist">
+            <li>Producte local i de temporada</li>
+            <li>Traçabilitat i comerç just</li>
+            <li>Selecció curada de dolços i salats</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Valors</h3>
+          <p>Qualitat · Origen · Sostenibilitat</p>
+          <p class="muted">Projecte social i cultural, a partir de l’arrel del nostre territori.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="productos" class="section alt">
+      <div class="wrap">
+        <h2>Productos destacados</h2>
+        <div class="grid">
+          <article class="product">
+            <div class="ph"></div>
+            <h3>Coca de llanda</h3>
+            <p>Esponjosa i aromàtica, la clàssica de la casa.</p>
+            <a class="btn small" href="tienda.html">Comprar</a>
+          </article>
+          <article class="product">
+            <div class="ph"></div>
+            <h3>Pastissets de moniato</h3>
+            <p>Farcit suau de moniato amb massa cruixent.</p>
+            <a class="btn small" href="tienda.html">Comprar</a>
+          </article>
+          <article class="product">
+            <div class="ph"></div>
+            <h3>Rosegons</h3>
+            <p>Tradició torrada per acompanyar el café.</p>
+            <a class="btn small" href="tienda.html">Comprar</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto" class="section">
+      <div class="wrap">
+        <h2>Contacto</h2>
+        <p>¿Eres productor/a o vols col·laborar?</p>
+        <p><a class="btn" href="mailto:hola@madealpoble.com">hola@madealpoble.com</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <small>© <span id="year"></span> Made al Poble · Tots els drets reservats</small>
+      <nav class="footer-nav">
+        <a href="legal.html">Aviso legal</a>
+        <a href="privacidad.html">Privacidad</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

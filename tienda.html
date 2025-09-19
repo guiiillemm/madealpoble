@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tienda · Made al Poble</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="index.html">Made al Poble</a>
+      <nav class="nav">
+        <a href="index.html#quienes">Quiénes somos</a>
+        <a href="index.html#productos">Productos</a>
+        <a class="active" href="tienda.html">Tienda</a>
+        <a href="index.html#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="wrap">
+      <h1>Tienda</h1>
+      <p class="muted">MVP estático: botones de compra externos (Stripe Payment Links) o carrito embebido (Shopify Buy Button / Ecwid). Reemplaza los enlaces “#” con tus URLs reales.</p>
+
+      <div class="grid">
+        <article class="product card">
+          <div class="ph"></div>
+          <h3>Coca de llanda</h3>
+          <p>Molde rectangular · 800 g aprox.</p>
+          <div class="price">12,00 €</div>
+          <!-- Sustituye # por tu enlace de pago de Stripe o por data-attrs de Snipcart/Ecwid -->
+          <a class="btn full" href="#" target="_blank" rel="noopener">Comprar ahora</a>
+        </article>
+
+        <article class="product card">
+          <div class="ph"></div>
+          <h3>Pastissets de moniato</h3>
+          <p>Pack de 6 unitats</p>
+          <div class="price">9,50 €</div>
+          <a class="btn full" href="#" target="_blank" rel="noopener">Comprar ahora</a>
+        </article>
+
+        <article class="product card">
+          <div class="ph"></div>
+          <h3>Rosegons</h3>
+          <p>Bolsa 300 g</p>
+          <div class="price">4,80 €</div>
+          <a class="btn full" href="#" target="_blank" rel="noopener">Comprar ahora</a>
+        </article>
+      </div>
+
+      <hr class="spacer" />
+
+      <h2>¿Quieres carrito completo?</h2>
+      <ol class="muted">
+        <li><strong>Shopify Buy Button</strong>: pega el script embebido aquí y configura tus productos desde Shopify.</li>
+        <li><strong>Ecwid</strong>: inserta el widget de tienda con su script.</li>
+      </ol>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <small>© <span id="year"></span> Made al Poble</small>
+      <nav class="footer-nav">
+        <a href="legal.html">Aviso legal</a>
+        <a href="privacidad.html">Privacidad</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
